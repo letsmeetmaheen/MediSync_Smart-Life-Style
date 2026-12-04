@@ -1,0 +1,1 @@
+# MediSync_Smart-Life-Style
